@@ -121,6 +121,15 @@ tagsonomy:
 
 projects:
 
+  - name: devops-registry-status-mcp
+    repo_url: https://github.com/theluckystrike/devops-registry-status-mcp
+    home_url: https://www.mcpstamp.com/free-servers/devops-registry-status-mcp/
+    date_added: 2026-12-06 14:15:00
+    desc: Open-source MCP server for checking live status and incident feeds across package registries and developer infrastructure.
+    tags:
+      - internet
+      - linux
+
 # Internet
 
   - name: ArchiveBox

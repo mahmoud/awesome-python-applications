@@ -15,7 +15,7 @@ are a gold mine of practical patterns that we know work together. A
 production application is worth a thousand blog posts and Stack
 Overflow answers.
 
-This document is an always-growing list of **426**
+This document is an always-growing list of **427**
 open-source Python applications arranged by topic, with links to
 repositories, docs, and more, generated from [structured
 data](https://github.com/mahmoud/awesome-python-applications/blob/master/projects.yaml)
@@ -37,11 +37,11 @@ thereof), see Architectures. -->
 1. <a href="#tag-internet">Internet</a> *(45)*
 1. <a href="#tag-audio">Audio</a> *(17)*
 1. <a href="#tag-video">Video</a> *(8)*
-1. <a href="#tag-ai">AI/ML</a> *(4)*
-1. <a href="#tag-graphics">Graphics</a> *(21)*
+1. <a href="#tag-ai">AI/ML</a> *(5)*
+1. <a href="#tag-graphics">Graphics</a> *(22)*
 1. <a href="#tag-games">Games</a> *(10)*
 1. <a href="#tag-productivity">Productivity</a> *(27)*
-1. <a href="#tag-organization">Organization</a> *(45)*
+1. <a href="#tag-organization">Organization</a> *(46)*
 1. <a href="#tag-communication">Communication</a> *(35)*
 1. <a href="#tag-education">Education</a> *(9)*
 1. <a href="#tag-science">Science</a> *(24)*
@@ -150,6 +150,7 @@ thereof), see Architectures. -->
   1. **dvc (Data Version Control)** - ([Repo](https://github.com/iterative/dvc), [Home](https://dvc.org/), [Docs](https://dvc.org/doc)) Command-line tool for version control over data used in machine learning projects. Aims to replace Excel and other tools used to track and deploy model versions. `(organization, scm, linux, windows, mac)`
   1. **MLflow** - ([Repo](https://github.com/mlflow/mlflow), [Home](https://mlflow.org/), [Docs](https://mlflow.org/docs/latest/index.html)) Integrated command-line application and web service, supporting an end-to-end machine-learning workflow around tracking, packaging, and deploying. Developed by [Databricks](https://docs.databricks.com/applications/mlflow/index.html). `(organization, dev, linux, mac, corp)`
   1. **Polyaxon** - ([Repo](https://github.com/polyaxon/polyaxon), [Home](https://polyaxon.com/), [Docs](https://docs.polyaxon.com/)) A web-based platform for reproducible and scalable machine learning experiment management and metrics-tracking, based on kubernetes, with support for TensorFlow, PyTorch, Keras, and many more. `(dev, server)`
+  1. **Vaquero** - ([Repo](https://github.com/BitWise-0x/Vaquero), [Home](https://vaquero.bitwise0x.com/)) Desktop app that learns a face from a few reference photos, then finds every photo and video of that person across folders, drives, and network shares and copies or moves them into one place, with on-device detection and recognition. `(graphics, organization, mac, qt6)`
 
 ## <a id="tag-graphics" href="#tag-graphics">Graphics</a>
 
@@ -174,6 +175,7 @@ thereof), see Architectures. -->
   1. **Quru Image Server** - ([Repo](https://github.com/quru/qis), [Home](https://www.quruimageserver.com/), [Demo](https://images.quru.com/demo), [Docs](https://github.com/quru/qis/blob/master/doc/overview.md)) High-performance web server for creating and delivering dynamic images. `(server)`
   1. **SK1** - ([Repo](https://github.com/sk1project/sk1-wx), [Home](https://sk1project.net/), [WP](https://en.wikipedia.org/wiki/SK1_%28program%29)) Feature-rich, cross-platform illustration program. `(linux, windows, mac, gtk, wx)`
   1. **Thumbor** - ([Repo](https://github.com/thumbor/thumbor), [Home](http://thumbor.org/), [Docs](https://thumbor.readthedocs.io/)) Photo thumbnail service with resizing, flipping, and smart cropping of images. `(dev, server)`
+  1. **Vaquero** - ([Repo](https://github.com/BitWise-0x/Vaquero), [Home](https://vaquero.bitwise0x.com/)) Desktop app that learns a face from a few reference photos, then finds every photo and video of that person across folders, drives, and network shares and copies or moves them into one place, with on-device detection and recognition. `(ai, organization, mac, qt6)`
 
 ## <a id="tag-games" href="#tag-games">Games</a>
 
@@ -262,6 +264,7 @@ thereof), see Architectures. -->
   1. **Senaite** - ([Repo](https://github.com/senaite/senaite.lims), [Home](https://www.senaite.com/)) Web-based, mobile-first laboratory information management system (LIMS). `(server)`
   1. **SiCKRAGE** - ([Repo](https://github.com/SiCKRAGE/SiCKRAGE), [gh](https://github.com/SiCKRAGE/SiCKRAGE)) Video library manager with support for automatic TV show archival. `(linux, windows)`
   1. **Taiga** - ([Repo](https://github.com/taigaio/taiga-back), [Home](https://taiga.io/), [Docs](https://docs.taiga.io/)) Web application built for managing projects with agile development processes. `(dev, server, django)`
+  1. **Vaquero** - ([Repo](https://github.com/BitWise-0x/Vaquero), [Home](https://vaquero.bitwise0x.com/)) Desktop app that learns a face from a few reference photos, then finds every photo and video of that person across folders, drives, and network shares and copies or moves them into one place, with on-device detection and recognition. `(ai, graphics, mac, qt6)`
   1. **Wikid Pad** - ([Repo](https://github.com/WikidPad/WikidPad), [Home](http://wikidpad.sourceforge.net/)) Desktop wiki notebook for storing your thoughts and ideas. `(linux, windows, mac, wx)`
   1. **Xandikos** - ([Repo](https://github.com/jelmer/xandikos), [Home](https://www.xandikos.org/)) Lightweight but relatively complete CardDAV/CalDAV server which backs up changes in a Git repository. `(server)`
   1. **Zim Wiki** - ([Repo](https://github.com/jaap-karssenberg/zim-desktop-wiki), [Home](http://zim-wiki.org/)) Desktop wiki designed for note-taking, list-making, and drafting. `(linux, windows, gtk)`

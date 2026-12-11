@@ -868,6 +868,17 @@ projects:
       - ai
       - dev
       - server
+  - name: Vaquero
+    repo_url: https://github.com/BitWise-0x/Vaquero
+    home_url: https://vaquero.bitwise0x.com/
+    date_added: 2026-12-11 12:00:00
+    desc: Desktop app that learns a face from a few reference photos, then finds every photo and video of that person across folders, drives, and network shares and copies or moves them into one place, with on-device detection and recognition.
+    tags:
+      - ai
+      - graphics
+      - organization
+      - mac
+      - qt6
 
 # Graphics
 

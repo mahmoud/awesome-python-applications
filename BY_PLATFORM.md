@@ -23,10 +23,10 @@ segmentation by distribution (i.e., Docker, etc.)
 
 **Contents**
 
-1. <a href="#tag-desktop">Desktop</a> *(260)*
+1. <a href="#tag-desktop">Desktop</a> *(261)*
     1. <a href="#tag-desktop.linux">Linux</a> *(240)*
     1. <a href="#tag-desktop.windows">Windows</a> *(151)*
-    1. <a href="#tag-desktop.mac">Mac</a> *(152)*
+    1. <a href="#tag-desktop.mac">Mac</a> *(153)*
     1. <a href="#tag-desktop.console">Console</a> *(22)*
 1. <a href="#tag-mobile">Mobile</a> *(1)*
     1. <a href="#tag-mobile.android">Android</a> *(1)*
@@ -582,6 +582,7 @@ segmentation by distribution (i.e., Docker, etc.)
   1. **Tribler** - ([Repo](https://github.com/Tribler/tribler), [Home](http://www.tribler.org/), [WP](https://en.wikipedia.org/wiki/Tribler)) Privacy enhanced BitTorrent client with P2P content discovery. `(internet, linux, windows, qt5)`
   1. **Universal Radio Hacker (URH)** - ([Repo](https://github.com/jopohl/urh)) Wireless protocol investigator, with a focus on analyzing proprietary IoT communication. `(security, linux, windows)`
   1. **Unknown Horizons** - ([Repo](https://github.com/unknown-horizons/unknown-horizons), [Home](http://unknown-horizons.org/)) 2D real-time strategy simulation with an emphasis on economy and city building. (Not unlike Age of Empires) `(games, linux, windows)`
+  1. **Vaquero** - ([Repo](https://github.com/BitWise-0x/Vaquero), [Home](https://vaquero.bitwise0x.com/)) Desktop app that learns a face from a few reference photos, then finds every photo and video of that person across folders, drives, and network shares and copies or moves them into one place, with on-device detection and recognition. `(ai, graphics, organization, qt6)`
   1. **Veusz** - ([Repo](https://github.com/veusz/veusz), [Home](https://veusz.github.io/)) 2D and 3D scientific plotting, designed to produce publication-ready PDF or SVG graphs. `(science, linux, windows, qt)`
   1. **Vidcutter** - ([Repo](https://github.com/ozmartian/vidcutter)) GUI and CLI aiming to be the fastest and simplest way to cut and join video. `(video, linux, windows)`
   1. **Virtaal** - ([Repo](https://github.com/translate/virtaal), [Home](http://virtaal.translatehouse.org/)) Cross-platform GUI for performing translation, with support for a variety of formats. `(communication, linux, windows, gtk)`
